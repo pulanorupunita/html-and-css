@@ -1,0 +1,39 @@
+body {
+    background-color: orangered;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+
+.navibar {
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+
+    
+
+        
+}
+
+.container {
+    display: grid;
+    align-items: end;
+    grid-template-columns: 1fr 1fr 1fr ; 
+    
+    
+}
+.container .box{
+    border: 2px solid whitesmoke;
+    margin: .5em;
+    height: 100px;
+    align-items: end;
+
+}
+
+
+

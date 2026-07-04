@@ -1,0 +1,17 @@
+h1{
+    color:blue;
+}
+.para{
+    border-style: solid;
+    border-style: 10px;
+    border-style: blue;
+    border: 10px solid blue;
+    width:50;
+    text-align: left;
+    text-align: right;
+    text-align: center;
+    text-align: justify;
+    padding: 20px;
+    margin: 100px;
+
+}
